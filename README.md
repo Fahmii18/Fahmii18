@@ -40,7 +40,7 @@ I'm an undergraduate Mathematics student at Universitas Negeri Malang, intereste
 - Created using Google Stitch.
 - [View Repository](https://github.com/Fahmii18/lms-departemen-matematika)
 
-### 📚 Training & Courses
+### 📚 Training & Certifications
 
 - Fundamental of Data Analyst – DQLab | Digital Talent Academy (260 Hours)
 - Practical Real Business Application for Data Analyst – DQLab | Digital Talent Academy (89 Hours)
