@@ -30,15 +30,15 @@ I'm an undergraduate Mathematics student at Universitas Negeri Malang, intereste
 ### 📂 Academic Projects
 
 **1. GuruPintar – Learning & Classroom Management Portal**
-- Developed a web application prototype for teachers and students.
-- Features include class management, QR attendance, assignments, quizzes, grading, learning materials, and schedules.
-- Technology: React, TypeScript, and Vite.
-- Developed with assistance from Google AI Studio.
+- Web application prototype for teachers and students.
+- Built with React, TypeScript, and Vite.
+- [View Repository](https://github.com/Fahmii18/gurupintar-portal-pembelajaran)
 
 **2. LMS Departemen Matematika**
-- Designed a Learning Management System interface prototype for administrators, lecturers, and students.
-- Features include dashboards, user and course management, materials, announcements, attendance, assignments, and gradebook.
-- Designed using Google Stitch.
+- Learning Management System interface prototype.
+- Designed for administrators, lecturers, and students.
+- Created using Google Stitch.
+- [View Repository](https://github.com/Fahmii18/lms-departemen-matematika)
 
 ### 📫 Connect With Me
 
