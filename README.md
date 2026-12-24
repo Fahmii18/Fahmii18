@@ -40,6 +40,15 @@ I'm an undergraduate Mathematics student at Universitas Negeri Malang, intereste
 - Created using Google Stitch.
 - [View Repository](https://github.com/Fahmii18/lms-departemen-matematika)
 
+### 📚 Training & Courses
+
+- Fundamental of Data Analyst – DQLab | Digital Talent Academy (260 Hours)
+- Practical Real Business Application for Data Analyst – DQLab | Digital Talent Academy (89 Hours)
+- Associate Data Scientist + Python – Digital Talent Academy (31 Hours)
+- Data Scientist Supervisor – Digital Talent Academy (20 Hours)
+- RevoU Mini Course – Intro to Data Analytics | 30 November – 4 December 2026
+- Pengenalan Data Science dan Pemanfaatannya di Berbagai Sektor – Digital Talent Scholarship 2026 (1 Hour)
+
 ### 📫 Connect With Me
 
 - LinkedIn: [Muhammad Fahmi Nurul Dzhini](https://www.linkedin.com/in/muhammad-fahmi-nurul-dzhini-92bb4a391)
